@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://metac3.github.io/MetaC3-s-Blog/sitemap.xml
